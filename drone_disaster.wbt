@@ -1,0 +1,1368 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/dji/mavic/protos/Mavic2Pro.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/humans/pedestrian/protos/Pedestrian.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/trees/protos/Oak.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/trees/protos/Pine.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/tesla/TeslaModel3Simple.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/SimpleTwoFloorsHouse.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Grass.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Asphalt.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/RedBricks.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Roughcast.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/OldPlywood.proto"
+WorldInfo {
+  basicTimeStep 8
+  defaultDamping Damping { linear 0.5 angular 0.5 }
+}
+Viewpoint {
+  orientation -0.35 0.35 0.87 1.71
+  position 0 -34 30
+  follow ""
+}
+TexturedBackground {
+  texture "noon_cloudy_countryside"
+}
+TexturedBackgroundLight {
+}
+Floor {
+  size 60 60
+  appearance Grass { textureTransform TextureTransform { scale 20 20 } }
+}
+Solid {
+  translation 0.00 0.00 0.010
+  rotation 0 0 1 0
+  children [ Shape { appearance Asphalt { textureTransform TextureTransform { scale 8 1 } } geometry Box { size 26.000 3.000 0.020 } } ]
+  name "o1"
+}
+Solid {
+  translation 0.00 0.00 0.015
+  rotation 0 0 1 1.5708
+  children [ Shape { appearance Asphalt { textureTransform TextureTransform { scale 8 1 } } geometry Box { size 26.000 3.000 0.020 } } ]
+  name "o2"
+}
+Solid {
+  translation -12.00 0.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 1.200 0.120 0.006 } } ]
+  name "o3"
+}
+Solid {
+  translation 0.00 -12.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 0.120 1.200 0.006 } } ]
+  name "o4"
+}
+Solid {
+  translation -9.00 0.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 1.200 0.120 0.006 } } ]
+  name "o5"
+}
+Solid {
+  translation 0.00 -9.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 0.120 1.200 0.006 } } ]
+  name "o6"
+}
+Solid {
+  translation -6.00 0.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 1.200 0.120 0.006 } } ]
+  name "o7"
+}
+Solid {
+  translation 0.00 -6.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 0.120 1.200 0.006 } } ]
+  name "o8"
+}
+Solid {
+  translation -3.00 0.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 1.200 0.120 0.006 } } ]
+  name "o9"
+}
+Solid {
+  translation 0.00 -3.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 0.120 1.200 0.006 } } ]
+  name "o10"
+}
+Solid {
+  translation 0.00 0.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 1.200 0.120 0.006 } } ]
+  name "o11"
+}
+Solid {
+  translation 0.00 0.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 0.120 1.200 0.006 } } ]
+  name "o12"
+}
+Solid {
+  translation 3.00 0.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 1.200 0.120 0.006 } } ]
+  name "o13"
+}
+Solid {
+  translation 0.00 3.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 0.120 1.200 0.006 } } ]
+  name "o14"
+}
+Solid {
+  translation 6.00 0.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 1.200 0.120 0.006 } } ]
+  name "o15"
+}
+Solid {
+  translation 0.00 6.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 0.120 1.200 0.006 } } ]
+  name "o16"
+}
+Solid {
+  translation 9.00 0.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 1.200 0.120 0.006 } } ]
+  name "o17"
+}
+Solid {
+  translation 0.00 9.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 0.120 1.200 0.006 } } ]
+  name "o18"
+}
+Solid {
+  translation 12.00 0.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 1.200 0.120 0.006 } } ]
+  name "o19"
+}
+Solid {
+  translation 0.00 12.00 0.032
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.95 0.95 0.9 roughness 1 metalness 0 } geometry Box { size 0.120 1.200 0.006 } } ]
+  name "o20"
+}
+Solid {
+  translation -7.00 7.00 0.020
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.45 0.43 0.4 roughness 1 metalness 0 } geometry Box { size 6.000 5.000 0.030 } } ]
+  name "o21"
+}
+Solid {
+  translation -9.00 9.50 0.923
+  rotation 0 0 1 0
+  children [ Shape { appearance RedBricks { } geometry Box { size 2.000 0.300 1.846 } } ]
+  name "o22"
+  boundingObject Box { size 2.000 0.300 1.846 }
+}
+Solid {
+  translation -5.00 9.50 1.042
+  rotation 0 0 1 0
+  children [ Shape { appearance RedBricks { } geometry Box { size 2.000 0.300 2.084 } } ]
+  name "o23"
+  boundingObject Box { size 2.000 0.300 2.084 }
+}
+Solid {
+  translation -10.00 8.00 1.095
+  rotation 0 0 1 0
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.300 2.000 2.190 } } ]
+  name "o24"
+  boundingObject Box { size 0.300 2.000 2.190 }
+}
+Solid {
+  translation -4.00 6.00 1.242
+  rotation 0 0 1 0
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.300 2.000 2.485 } } ]
+  name "o25"
+  boundingObject Box { size 0.300 2.000 2.485 }
+}
+Solid {
+  translation -8.80 4.50 1.040
+  rotation 0 0 1 0
+  children [ Shape { appearance RedBricks { } geometry Box { size 2.400 0.300 2.080 } } ]
+  name "o26"
+  boundingObject Box { size 2.400 0.300 2.080 }
+}
+Solid {
+  translation -4.04 4.17 0.243
+  rotation -0.31 -0.02 0.85 0.74
+  children [ Shape { appearance Roughcast { } geometry Box { size 1.943 0.989 0.180 } } ]
+  name "o27"
+  boundingObject Box { size 1.943 0.989 0.180 }
+}
+Solid {
+  translation -6.69 7.44 0.153
+  rotation -0.27 0.24 0.85 0.42
+  children [ Shape { appearance OldPlywood { } geometry Box { size 1.217 0.768 0.180 } } ]
+  name "o28"
+  boundingObject Box { size 1.217 0.768 0.180 }
+}
+Solid {
+  translation -6.18 4.76 0.150
+  rotation 0.37 -0.27 0.85 0.50
+  children [ Shape { appearance Roughcast { } geometry Box { size 1.871 0.726 0.180 } } ]
+  name "o29"
+  boundingObject Box { size 1.871 0.726 0.180 }
+}
+Solid {
+  translation -8.30 5.19 0.325
+  rotation 0.37 0.31 0.85 0.90
+  children [ Shape { appearance Roughcast { } geometry Box { size 1.626 0.709 0.180 } } ]
+  name "o30"
+  boundingObject Box { size 1.626 0.709 0.180 }
+}
+Solid {
+  translation -7.97 5.00 0.179
+  rotation 0.08 0.17 0.85 0.20
+  children [ Shape { appearance Roughcast { } geometry Box { size 1.065 0.781 0.180 } } ]
+  name "o31"
+  boundingObject Box { size 1.065 0.781 0.180 }
+}
+Solid {
+  translation 7.00 7.00 0.020
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.45 0.43 0.4 roughness 1 metalness 0 } geometry Box { size 6.000 5.000 0.030 } } ]
+  name "o32"
+}
+Solid {
+  translation 5.00 9.50 0.655
+  rotation 0 0 1 0
+  children [ Shape { appearance Roughcast { colorOverride 0.75 0.65 0.45 } geometry Box { size 2.000 0.300 1.311 } } ]
+  name "o33"
+  boundingObject Box { size 2.000 0.300 1.311 }
+}
+Solid {
+  translation 9.00 9.50 0.606
+  rotation 0 0 1 0
+  children [ Shape { appearance Roughcast { colorOverride 0.75 0.65 0.45 } geometry Box { size 2.000 0.300 1.212 } } ]
+  name "o34"
+  boundingObject Box { size 2.000 0.300 1.212 }
+}
+Solid {
+  translation 4.00 8.00 0.996
+  rotation 0 0 1 0
+  children [ Shape { appearance Roughcast { colorOverride 0.75 0.65 0.45 } geometry Box { size 0.300 2.000 1.993 } } ]
+  name "o35"
+  boundingObject Box { size 0.300 2.000 1.993 }
+}
+Solid {
+  translation 10.00 6.00 0.485
+  rotation 0 0 1 0
+  children [ Shape { appearance Roughcast { colorOverride 0.75 0.65 0.45 } geometry Box { size 0.300 2.000 0.970 } } ]
+  name "o36"
+  boundingObject Box { size 0.300 2.000 0.970 }
+}
+Solid {
+  translation 5.20 4.50 0.773
+  rotation 0 0 1 0
+  children [ Shape { appearance Roughcast { colorOverride 0.75 0.65 0.45 } geometry Box { size 2.400 0.300 1.545 } } ]
+  name "o37"
+  boundingObject Box { size 2.400 0.300 1.545 }
+}
+Solid {
+  translation 4.73 5.54 0.338
+  rotation -0.39 0.23 0.85 1.10
+  children [ Shape { appearance OldPlywood { } geometry Box { size 1.949 0.815 0.180 } } ]
+  name "o38"
+  boundingObject Box { size 1.949 0.815 0.180 }
+}
+Solid {
+  translation 7.55 4.05 0.159
+  rotation -0.30 -0.20 0.85 2.46
+  children [ Shape { appearance Roughcast { } geometry Box { size 1.181 1.173 0.180 } } ]
+  name "o39"
+  boundingObject Box { size 1.181 1.173 0.180 }
+}
+Solid {
+  translation 6.74 7.07 0.329
+  rotation 0.29 -0.37 0.85 2.84
+  children [ Shape { appearance OldPlywood { } geometry Box { size 1.251 0.878 0.180 } } ]
+  name "o40"
+  boundingObject Box { size 1.251 0.878 0.180 }
+}
+Solid {
+  translation 4.14 6.04 0.272
+  rotation -0.15 -0.15 0.85 0.53
+  children [ Shape { appearance Roughcast { } geometry Box { size 1.918 0.804 0.180 } } ]
+  name "o41"
+  boundingObject Box { size 1.918 0.804 0.180 }
+}
+Solid {
+  translation 4.05 4.89 0.288
+  rotation -0.34 0.08 0.85 2.77
+  children [ Shape { appearance Roughcast { } geometry Box { size 1.997 0.697 0.180 } } ]
+  name "o42"
+  boundingObject Box { size 1.997 0.697 0.180 }
+}
+Solid {
+  translation -7.00 -7.00 0.020
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.45 0.43 0.4 roughness 1 metalness 0 } geometry Box { size 6.000 5.000 0.030 } } ]
+  name "o43"
+}
+Solid {
+  translation -9.00 -4.50 0.332
+  rotation 0 0 1 0
+  children [ Shape { appearance Roughcast { colorOverride 0.35 0.55 0.65 } geometry Box { size 2.000 0.300 0.664 } } ]
+  name "o44"
+  boundingObject Box { size 2.000 0.300 0.664 }
+}
+Solid {
+  translation -5.00 -4.50 1.041
+  rotation 0 0 1 0
+  children [ Shape { appearance Roughcast { colorOverride 0.35 0.55 0.65 } geometry Box { size 2.000 0.300 2.081 } } ]
+  name "o45"
+  boundingObject Box { size 2.000 0.300 2.081 }
+}
+Solid {
+  translation -10.00 -6.00 0.644
+  rotation 0 0 1 0
+  children [ Shape { appearance Roughcast { colorOverride 0.35 0.55 0.65 } geometry Box { size 0.300 2.000 1.288 } } ]
+  name "o46"
+  boundingObject Box { size 0.300 2.000 1.288 }
+}
+Solid {
+  translation -4.00 -8.00 0.550
+  rotation 0 0 1 0
+  children [ Shape { appearance Roughcast { colorOverride 0.35 0.55 0.65 } geometry Box { size 0.300 2.000 1.100 } } ]
+  name "o47"
+  boundingObject Box { size 0.300 2.000 1.100 }
+}
+Solid {
+  translation -8.80 -9.50 0.951
+  rotation 0 0 1 0
+  children [ Shape { appearance Roughcast { colorOverride 0.35 0.55 0.65 } geometry Box { size 2.400 0.300 1.902 } } ]
+  name "o48"
+  boundingObject Box { size 2.400 0.300 1.902 }
+}
+Solid {
+  translation -9.48 -4.13 0.278
+  rotation -0.30 0.19 0.85 2.85
+  children [ Shape { appearance Roughcast { } geometry Box { size 1.802 0.801 0.180 } } ]
+  name "o49"
+  boundingObject Box { size 1.802 0.801 0.180 }
+}
+Solid {
+  translation -6.09 -5.27 0.171
+  rotation -0.16 -0.04 0.85 3.00
+  children [ Shape { appearance OldPlywood { } geometry Box { size 1.435 0.690 0.180 } } ]
+  name "o50"
+  boundingObject Box { size 1.435 0.690 0.180 }
+}
+Solid {
+  translation -4.53 -4.14 0.241
+  rotation -0.18 -0.02 0.85 2.71
+  children [ Shape { appearance OldPlywood { } geometry Box { size 1.488 1.038 0.180 } } ]
+  name "o51"
+  boundingObject Box { size 1.488 1.038 0.180 }
+}
+Solid {
+  translation -9.71 -5.07 0.256
+  rotation -0.26 -0.01 0.85 1.55
+  children [ Shape { appearance OldPlywood { } geometry Box { size 1.179 1.162 0.180 } } ]
+  name "o52"
+  boundingObject Box { size 1.179 1.162 0.180 }
+}
+Solid {
+  translation -6.66 -6.98 0.163
+  rotation 0.21 -0.11 0.85 2.11
+  children [ Shape { appearance Roughcast { } geometry Box { size 1.795 0.813 0.180 } } ]
+  name "o53"
+  boundingObject Box { size 1.795 0.813 0.180 }
+}
+Solid {
+  translation 7.00 -7.00 0.020
+  rotation 0 0 1 0
+  children [ Shape { appearance PBRAppearance { baseColor 0.45 0.43 0.4 roughness 1 metalness 0 } geometry Box { size 6.000 5.000 0.030 } } ]
+  name "o54"
+}
+Solid {
+  translation 5.00 -4.50 0.581
+  rotation 0 0 1 0
+  children [ Shape { appearance RedBricks { } geometry Box { size 2.000 0.300 1.162 } } ]
+  name "o55"
+  boundingObject Box { size 2.000 0.300 1.162 }
+}
+Solid {
+  translation 9.00 -4.50 0.786
+  rotation 0 0 1 0
+  children [ Shape { appearance RedBricks { } geometry Box { size 2.000 0.300 1.571 } } ]
+  name "o56"
+  boundingObject Box { size 2.000 0.300 1.571 }
+}
+Solid {
+  translation 4.00 -6.00 1.070
+  rotation 0 0 1 0
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.300 2.000 2.139 } } ]
+  name "o57"
+  boundingObject Box { size 0.300 2.000 2.139 }
+}
+Solid {
+  translation 10.00 -8.00 0.991
+  rotation 0 0 1 0
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.300 2.000 1.982 } } ]
+  name "o58"
+  boundingObject Box { size 0.300 2.000 1.982 }
+}
+Solid {
+  translation 5.20 -9.50 0.594
+  rotation 0 0 1 0
+  children [ Shape { appearance RedBricks { } geometry Box { size 2.400 0.300 1.188 } } ]
+  name "o59"
+  boundingObject Box { size 2.400 0.300 1.188 }
+}
+Solid {
+  translation 10.12 -6.10 0.266
+  rotation -0.14 -0.18 0.85 0.87
+  children [ Shape { appearance OldPlywood { } geometry Box { size 1.012 0.928 0.180 } } ]
+  name "o60"
+  boundingObject Box { size 1.012 0.928 0.180 }
+}
+Solid {
+  translation 7.00 -5.96 0.221
+  rotation -0.12 0.27 0.85 2.61
+  children [ Shape { appearance OldPlywood { } geometry Box { size 1.274 0.807 0.180 } } ]
+  name "o61"
+  boundingObject Box { size 1.274 0.807 0.180 }
+}
+Solid {
+  translation 8.32 -4.14 0.341
+  rotation -0.24 -0.11 0.85 2.56
+  children [ Shape { appearance Roughcast { } geometry Box { size 1.518 0.918 0.180 } } ]
+  name "o62"
+  boundingObject Box { size 1.518 0.918 0.180 }
+}
+Solid {
+  translation 5.48 -9.53 0.284
+  rotation -0.16 0.04 0.85 2.60
+  children [ Shape { appearance OldPlywood { } geometry Box { size 1.417 0.970 0.180 } } ]
+  name "o63"
+  boundingObject Box { size 1.417 0.970 0.180 }
+}
+Solid {
+  translation 5.39 -4.02 0.189
+  rotation -0.22 0.15 0.85 1.89
+  children [ Shape { appearance Roughcast { } geometry Box { size 1.586 0.974 0.180 } } ]
+  name "o64"
+  boundingObject Box { size 1.586 0.974 0.180 }
+}
+Solid {
+  translation -9.88 -0.55 0.115
+  rotation 0.97 0.48 0.5 1.64
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.321 0.229 0.160 } } ]
+  name "o65"
+  boundingObject Box { size 0.321 0.229 0.160 }
+}
+Solid {
+  translation -10.43 -0.15 0.148
+  rotation 0.59 0.24 0.5 2.71
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.414 0.295 0.207 } } ]
+  name "o66"
+  boundingObject Box { size 0.414 0.295 0.207 }
+}
+Solid {
+  translation -10.35 -0.44 0.075
+  rotation 0.87 0.69 0.5 1.64
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.210 0.150 0.105 } } ]
+  name "o67"
+  boundingObject Box { size 0.210 0.150 0.105 }
+}
+Solid {
+  translation -10.40 -0.73 0.244
+  rotation 0.55 0.34 0.5 1.74
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.683 0.488 0.341 } } ]
+  name "o68"
+  boundingObject Box { size 0.683 0.488 0.341 }
+}
+Solid {
+  translation -9.91 -1.00 0.243
+  rotation 0.64 0.37 0.5 0.43
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.680 0.485 0.340 } } ]
+  name "o69"
+  boundingObject Box { size 0.680 0.485 0.340 }
+}
+Solid {
+  translation -11.00 -1.02 0.179
+  rotation 0.61 0.35 0.5 2.68
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.502 0.359 0.251 } } ]
+  name "o70"
+  boundingObject Box { size 0.502 0.359 0.251 }
+}
+Solid {
+  translation -9.68 -0.30 0.075
+  rotation 0.54 0.33 0.5 2.63
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.210 0.150 0.105 } } ]
+  name "o71"
+  boundingObject Box { size 0.210 0.150 0.105 }
+}
+Solid {
+  translation -11.07 -0.15 0.174
+  rotation 0.29 0.97 0.5 1.14
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.487 0.348 0.243 } } ]
+  name "o72"
+  boundingObject Box { size 0.487 0.348 0.243 }
+}
+Solid {
+  translation 10.08 10.23 0.179
+  rotation 0.25 0.02 0.5 2.84
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.502 0.359 0.251 } } ]
+  name "o73"
+  boundingObject Box { size 0.502 0.359 0.251 }
+}
+Solid {
+  translation 10.35 9.01 0.129
+  rotation 0.12 0.62 0.5 1.33
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.361 0.258 0.180 } } ]
+  name "o74"
+  boundingObject Box { size 0.361 0.258 0.180 }
+}
+Solid {
+  translation 10.29 8.37 0.126
+  rotation 0.48 0.56 0.5 0.73
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.354 0.253 0.177 } } ]
+  name "o75"
+  boundingObject Box { size 0.354 0.253 0.177 }
+}
+Solid {
+  translation 10.60 9.21 0.158
+  rotation 0.72 0.29 0.5 1.48
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.442 0.316 0.221 } } ]
+  name "o76"
+  boundingObject Box { size 0.442 0.316 0.221 }
+}
+Solid {
+  translation 9.35 9.01 0.249
+  rotation 0.90 0.02 0.5 0.38
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.696 0.497 0.348 } } ]
+  name "o77"
+  boundingObject Box { size 0.696 0.497 0.348 }
+}
+Solid {
+  translation 10.00 8.57 0.124
+  rotation 0.53 0.46 0.5 1.08
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.348 0.249 0.174 } } ]
+  name "o78"
+  boundingObject Box { size 0.348 0.249 0.174 }
+}
+Solid {
+  translation 10.05 9.04 0.205
+  rotation 0.55 0.69 0.5 0.32
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.575 0.411 0.288 } } ]
+  name "o79"
+  boundingObject Box { size 0.575 0.411 0.288 }
+}
+Solid {
+  translation 10.30 9.50 0.195
+  rotation 0.59 0.69 0.5 2.86
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.547 0.391 0.273 } } ]
+  name "o80"
+  boundingObject Box { size 0.547 0.391 0.273 }
+}
+Solid {
+  translation 2.68 7.98 0.222
+  rotation 0.20 0.30 0.5 2.49
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.622 0.444 0.311 } } ]
+  name "o81"
+  boundingObject Box { size 0.622 0.444 0.311 }
+}
+Solid {
+  translation 3.59 7.36 0.087
+  rotation 0.58 0.65 0.5 1.42
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.242 0.173 0.121 } } ]
+  name "o82"
+  boundingObject Box { size 0.242 0.173 0.121 }
+}
+Solid {
+  translation 3.59 8.42 0.129
+  rotation 0.97 0.54 0.5 1.28
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.362 0.259 0.181 } } ]
+  name "o83"
+  boundingObject Box { size 0.362 0.259 0.181 }
+}
+Solid {
+  translation 3.89 8.09 0.170
+  rotation 0.82 0.79 0.5 1.99
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.475 0.339 0.238 } } ]
+  name "o84"
+  boundingObject Box { size 0.475 0.339 0.238 }
+}
+Solid {
+  translation 3.08 6.80 0.079
+  rotation 0.70 0.05 0.5 2.53
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.223 0.159 0.111 } } ]
+  name "o85"
+  boundingObject Box { size 0.223 0.159 0.111 }
+}
+Solid {
+  translation 2.67 7.11 0.113
+  rotation 0.89 0.99 0.5 2.12
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.317 0.227 0.159 } } ]
+  name "o86"
+  boundingObject Box { size 0.317 0.227 0.159 }
+}
+Solid {
+  translation 3.38 8.13 0.152
+  rotation 0.07 0.21 0.5 1.67
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.425 0.303 0.212 } } ]
+  name "o87"
+  boundingObject Box { size 0.425 0.303 0.212 }
+}
+Solid {
+  translation 3.27 7.57 0.191
+  rotation 0.58 0.74 0.5 2.64
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.534 0.381 0.267 } } ]
+  name "o88"
+  boundingObject Box { size 0.534 0.381 0.267 }
+}
+Solid {
+  translation -8.42 -1.78 0.130
+  rotation 0.37 0.06 0.5 2.09
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.364 0.260 0.182 } } ]
+  name "o89"
+  boundingObject Box { size 0.364 0.260 0.182 }
+}
+Solid {
+  translation -8.37 -1.85 0.101
+  rotation 0.55 0.22 0.5 0.19
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.284 0.203 0.142 } } ]
+  name "o90"
+  boundingObject Box { size 0.284 0.203 0.142 }
+}
+Solid {
+  translation -7.88 -1.79 0.116
+  rotation 0.81 0.86 0.5 1.36
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.325 0.232 0.163 } } ]
+  name "o91"
+  boundingObject Box { size 0.325 0.232 0.163 }
+}
+Solid {
+  translation -7.99 -1.45 0.143
+  rotation 0.09 0.67 0.5 0.27
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.401 0.286 0.200 } } ]
+  name "o92"
+  boundingObject Box { size 0.401 0.286 0.200 }
+}
+Solid {
+  translation -8.29 -1.67 0.097
+  rotation 0.48 0.32 0.5 2.39
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.271 0.194 0.136 } } ]
+  name "o93"
+  boundingObject Box { size 0.271 0.194 0.136 }
+}
+Solid {
+  translation -8.07 -1.63 0.080
+  rotation 0.94 0.43 0.5 2.38
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.224 0.160 0.112 } } ]
+  name "o94"
+  boundingObject Box { size 0.224 0.160 0.112 }
+}
+Solid {
+  translation -7.28 -1.06 0.206
+  rotation 0.82 0.14 0.5 1.87
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.577 0.412 0.289 } } ]
+  name "o95"
+  boundingObject Box { size 0.577 0.412 0.289 }
+}
+Solid {
+  translation -8.01 -1.14 0.137
+  rotation 0.71 0.80 0.5 1.13
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.384 0.274 0.192 } } ]
+  name "o96"
+  boundingObject Box { size 0.384 0.274 0.192 }
+}
+Solid {
+  translation 4.21 -3.87 0.127
+  rotation 0.52 0.59 0.5 1.72
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.355 0.254 0.177 } } ]
+  name "o97"
+  boundingObject Box { size 0.355 0.254 0.177 }
+}
+Solid {
+  translation 4.76 -3.01 0.205
+  rotation 0.19 0.20 0.5 1.47
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.573 0.409 0.286 } } ]
+  name "o98"
+  boundingObject Box { size 0.573 0.409 0.286 }
+}
+Solid {
+  translation 4.70 -3.43 0.239
+  rotation 0.47 0.89 0.5 1.86
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.669 0.478 0.335 } } ]
+  name "o99"
+  boundingObject Box { size 0.669 0.478 0.335 }
+}
+Solid {
+  translation 4.72 -3.08 0.150
+  rotation 0.65 0.07 0.5 2.61
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.420 0.300 0.210 } } ]
+  name "o100"
+  boundingObject Box { size 0.420 0.300 0.210 }
+}
+Solid {
+  translation 4.40 -3.02 0.227
+  rotation 0.28 0.16 0.5 0.86
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.636 0.454 0.318 } } ]
+  name "o101"
+  boundingObject Box { size 0.636 0.454 0.318 }
+}
+Solid {
+  translation 4.80 -3.11 0.116
+  rotation 0.32 0.06 0.5 0.07
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.325 0.232 0.163 } } ]
+  name "o102"
+  boundingObject Box { size 0.325 0.232 0.163 }
+}
+Solid {
+  translation 5.04 -3.31 0.155
+  rotation 0.32 0.45 0.5 0.72
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.434 0.310 0.217 } } ]
+  name "o103"
+  boundingObject Box { size 0.434 0.310 0.217 }
+}
+Solid {
+  translation 5.52 -2.98 0.249
+  rotation 0.23 0.08 0.5 1.20
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.697 0.498 0.348 } } ]
+  name "o104"
+  boundingObject Box { size 0.697 0.498 0.348 }
+}
+Solid {
+  translation 10.10 -2.92 0.130
+  rotation 0.99 0.47 0.5 2.33
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.363 0.259 0.181 } } ]
+  name "o105"
+  boundingObject Box { size 0.363 0.259 0.181 }
+}
+Solid {
+  translation 10.45 -2.87 0.106
+  rotation 0.43 0.98 0.5 0.02
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.296 0.211 0.148 } } ]
+  name "o106"
+  boundingObject Box { size 0.296 0.211 0.148 }
+}
+Solid {
+  translation 10.49 -3.39 0.086
+  rotation 0.03 0.84 0.5 2.51
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.240 0.171 0.120 } } ]
+  name "o107"
+  boundingObject Box { size 0.240 0.171 0.120 }
+}
+Solid {
+  translation 11.01 -3.22 0.174
+  rotation 0.90 0.49 0.5 2.81
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.487 0.348 0.243 } } ]
+  name "o108"
+  boundingObject Box { size 0.487 0.348 0.243 }
+}
+Solid {
+  translation 10.42 -2.86 0.084
+  rotation 0.78 0.05 0.5 2.50
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.236 0.169 0.118 } } ]
+  name "o109"
+  boundingObject Box { size 0.236 0.169 0.118 }
+}
+Solid {
+  translation 9.90 -3.62 0.153
+  rotation 0.18 0.51 0.5 1.21
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.428 0.306 0.214 } } ]
+  name "o110"
+  boundingObject Box { size 0.428 0.306 0.214 }
+}
+Solid {
+  translation 10.72 -2.81 0.168
+  rotation 0.09 0.99 0.5 0.49
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.470 0.336 0.235 } } ]
+  name "o111"
+  boundingObject Box { size 0.470 0.336 0.235 }
+}
+Solid {
+  translation 10.35 -3.54 0.088
+  rotation 0.54 0.49 0.5 1.71
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.247 0.176 0.123 } } ]
+  name "o112"
+  boundingObject Box { size 0.247 0.176 0.123 }
+}
+Solid {
+  translation -2.42 2.57 0.202
+  rotation 0.89 1.00 0.5 1.66
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.566 0.404 0.283 } } ]
+  name "o113"
+  boundingObject Box { size 0.566 0.404 0.283 }
+}
+Solid {
+  translation -3.41 2.83 0.099
+  rotation 0.82 0.31 0.5 0.39
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.278 0.199 0.139 } } ]
+  name "o114"
+  boundingObject Box { size 0.278 0.199 0.139 }
+}
+Solid {
+  translation -2.71 2.92 0.089
+  rotation 0.97 0.67 0.5 0.83
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.250 0.179 0.125 } } ]
+  name "o115"
+  boundingObject Box { size 0.250 0.179 0.125 }
+}
+Solid {
+  translation -2.71 3.38 0.161
+  rotation 0.88 0.89 0.5 0.22
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.451 0.322 0.226 } } ]
+  name "o116"
+  boundingObject Box { size 0.451 0.322 0.226 }
+}
+Solid {
+  translation -3.21 3.22 0.210
+  rotation 0.90 0.65 0.5 2.28
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.587 0.419 0.294 } } ]
+  name "o117"
+  boundingObject Box { size 0.587 0.419 0.294 }
+}
+Solid {
+  translation -3.40 3.01 0.176
+  rotation 0.78 0.02 0.5 0.14
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.492 0.351 0.246 } } ]
+  name "o118"
+  boundingObject Box { size 0.492 0.351 0.246 }
+}
+Solid {
+  translation -2.15 3.20 0.150
+  rotation 0.13 0.07 0.5 0.51
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.420 0.300 0.210 } } ]
+  name "o119"
+  boundingObject Box { size 0.420 0.300 0.210 }
+}
+Solid {
+  translation -2.86 2.46 0.121
+  rotation 0.54 0.74 0.5 0.08
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.339 0.242 0.169 } } ]
+  name "o120"
+  boundingObject Box { size 0.339 0.242 0.169 }
+}
+Solid {
+  translation -8.61 10.45 0.220
+  rotation 0.02 0.53 0.5 0.38
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.615 0.439 0.307 } } ]
+  name "o121"
+  boundingObject Box { size 0.615 0.439 0.307 }
+}
+Solid {
+  translation -8.47 10.52 0.110
+  rotation 0.83 0.73 0.5 0.29
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.309 0.220 0.154 } } ]
+  name "o122"
+  boundingObject Box { size 0.309 0.220 0.154 }
+}
+Solid {
+  translation -8.02 10.88 0.168
+  rotation 0.76 0.43 0.5 1.29
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.470 0.336 0.235 } } ]
+  name "o123"
+  boundingObject Box { size 0.470 0.336 0.235 }
+}
+Solid {
+  translation -8.59 10.43 0.133
+  rotation 0.43 0.44 0.5 2.30
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.373 0.267 0.187 } } ]
+  name "o124"
+  boundingObject Box { size 0.373 0.267 0.187 }
+}
+Solid {
+  translation -9.36 10.11 0.239
+  rotation 0.00 0.13 0.5 2.55
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.669 0.478 0.334 } } ]
+  name "o125"
+  boundingObject Box { size 0.669 0.478 0.334 }
+}
+Solid {
+  translation -8.32 10.35 0.195
+  rotation 0.24 0.71 0.5 1.06
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.546 0.390 0.273 } } ]
+  name "o126"
+  boundingObject Box { size 0.546 0.390 0.273 }
+}
+Solid {
+  translation -8.10 11.04 0.156
+  rotation 0.56 0.36 0.5 2.25
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.437 0.312 0.219 } } ]
+  name "o127"
+  boundingObject Box { size 0.437 0.312 0.219 }
+}
+Solid {
+  translation -8.50 10.57 0.117
+  rotation 0.84 0.85 0.5 1.85
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.328 0.235 0.164 } } ]
+  name "o128"
+  boundingObject Box { size 0.328 0.235 0.164 }
+}
+Solid {
+  translation -2.29 -7.85 0.221
+  rotation 0.40 0.75 0.5 0.84
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.618 0.441 0.309 } } ]
+  name "o129"
+  boundingObject Box { size 0.618 0.441 0.309 }
+}
+Solid {
+  translation -1.99 -8.50 0.236
+  rotation 0.68 0.86 0.5 1.87
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.661 0.472 0.331 } } ]
+  name "o130"
+  boundingObject Box { size 0.661 0.472 0.331 }
+}
+Solid {
+  translation -2.22 -7.81 0.215
+  rotation 0.61 0.62 0.5 2.44
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.602 0.430 0.301 } } ]
+  name "o131"
+  boundingObject Box { size 0.602 0.430 0.301 }
+}
+Solid {
+  translation -2.42 -8.35 0.079
+  rotation 0.38 0.48 0.5 2.11
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.221 0.158 0.110 } } ]
+  name "o132"
+  boundingObject Box { size 0.221 0.158 0.110 }
+}
+Solid {
+  translation -1.45 -7.93 0.145
+  rotation 0.56 0.06 0.5 0.44
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.406 0.290 0.203 } } ]
+  name "o133"
+  boundingObject Box { size 0.406 0.290 0.203 }
+}
+Solid {
+  translation -2.10 -7.87 0.148
+  rotation 0.21 0.29 0.5 0.08
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.414 0.296 0.207 } } ]
+  name "o134"
+  boundingObject Box { size 0.414 0.296 0.207 }
+}
+Solid {
+  translation -2.79 -8.36 0.210
+  rotation 0.41 0.97 0.5 0.04
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.589 0.421 0.295 } } ]
+  name "o135"
+  boundingObject Box { size 0.589 0.421 0.295 }
+}
+Solid {
+  translation -2.17 -7.74 0.238
+  rotation 0.67 0.96 0.5 2.69
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.665 0.475 0.333 } } ]
+  name "o136"
+  boundingObject Box { size 0.665 0.475 0.333 }
+}
+Solid {
+  translation 3.92 7.27 0.204
+  rotation 0.09 0.12 0.5 1.03
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.572 0.409 0.286 } } ]
+  name "o137"
+  boundingObject Box { size 0.572 0.409 0.286 }
+}
+Solid {
+  translation 3.19 7.93 0.212
+  rotation 0.39 0.18 0.5 1.96
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.595 0.425 0.297 } } ]
+  name "o138"
+  boundingObject Box { size 0.595 0.425 0.297 }
+}
+Solid {
+  translation 4.59 7.15 0.232
+  rotation 0.32 0.84 0.5 2.67
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.651 0.465 0.325 } } ]
+  name "o139"
+  boundingObject Box { size 0.651 0.465 0.325 }
+}
+Solid {
+  translation 4.43 7.41 0.195
+  rotation 0.21 0.31 0.5 0.80
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.547 0.391 0.274 } } ]
+  name "o140"
+  boundingObject Box { size 0.547 0.391 0.274 }
+}
+Solid {
+  translation 4.32 7.30 0.184
+  rotation 0.41 0.19 0.5 1.97
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.515 0.368 0.257 } } ]
+  name "o141"
+  boundingObject Box { size 0.515 0.368 0.257 }
+}
+Solid {
+  translation 3.73 7.03 0.175
+  rotation 0.73 0.42 0.5 1.28
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.489 0.349 0.245 } } ]
+  name "o142"
+  boundingObject Box { size 0.489 0.349 0.245 }
+}
+Solid {
+  translation 4.41 7.25 0.168
+  rotation 0.08 0.89 0.5 0.99
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.469 0.335 0.235 } } ]
+  name "o143"
+  boundingObject Box { size 0.469 0.335 0.235 }
+}
+Solid {
+  translation 4.33 7.71 0.149
+  rotation 0.60 0.18 0.5 0.57
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.417 0.298 0.208 } } ]
+  name "o144"
+  boundingObject Box { size 0.417 0.298 0.208 }
+}
+Solid {
+  translation 2.06 3.08 0.196
+  rotation 0.14 0.52 0.5 0.22
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.548 0.392 0.274 } } ]
+  name "o145"
+  boundingObject Box { size 0.548 0.392 0.274 }
+}
+Solid {
+  translation 1.69 3.30 0.108
+  rotation 0.89 0.62 0.5 2.39
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.303 0.216 0.151 } } ]
+  name "o146"
+  boundingObject Box { size 0.303 0.216 0.151 }
+}
+Solid {
+  translation 2.68 3.23 0.222
+  rotation 0.09 0.15 0.5 1.85
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.622 0.444 0.311 } } ]
+  name "o147"
+  boundingObject Box { size 0.622 0.444 0.311 }
+}
+Solid {
+  translation 2.11 2.57 0.093
+  rotation 0.71 0.92 0.5 2.87
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.261 0.187 0.131 } } ]
+  name "o148"
+  boundingObject Box { size 0.261 0.187 0.131 }
+}
+Solid {
+  translation 2.26 3.18 0.184
+  rotation 0.81 0.20 0.5 0.97
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.516 0.369 0.258 } } ]
+  name "o149"
+  boundingObject Box { size 0.516 0.369 0.258 }
+}
+Solid {
+  translation 3.00 2.47 0.105
+  rotation 0.25 0.94 0.5 1.40
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.295 0.211 0.147 } } ]
+  name "o150"
+  boundingObject Box { size 0.295 0.211 0.147 }
+}
+Solid {
+  translation 3.10 3.09 0.076
+  rotation 0.68 0.50 0.5 2.89
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.213 0.152 0.106 } } ]
+  name "o151"
+  boundingObject Box { size 0.213 0.152 0.106 }
+}
+Solid {
+  translation 2.69 3.52 0.240
+  rotation 0.71 0.02 0.5 2.43
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.673 0.481 0.337 } } ]
+  name "o152"
+  boundingObject Box { size 0.673 0.481 0.337 }
+}
+Solid {
+  translation 10.86 5.70 0.109
+  rotation 0.64 0.77 0.5 0.27
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.306 0.218 0.153 } } ]
+  name "o153"
+  boundingObject Box { size 0.306 0.218 0.153 }
+}
+Solid {
+  translation 10.18 6.04 0.094
+  rotation 0.52 0.05 0.5 1.26
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.264 0.188 0.132 } } ]
+  name "o154"
+  boundingObject Box { size 0.264 0.188 0.132 }
+}
+Solid {
+  translation 10.90 5.39 0.117
+  rotation 0.97 0.55 0.5 1.30
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.327 0.233 0.163 } } ]
+  name "o155"
+  boundingObject Box { size 0.327 0.233 0.163 }
+}
+Solid {
+  translation 11.42 4.87 0.106
+  rotation 0.09 0.36 0.5 2.43
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.298 0.213 0.149 } } ]
+  name "o156"
+  boundingObject Box { size 0.298 0.213 0.149 }
+}
+Solid {
+  translation 11.02 5.14 0.076
+  rotation 0.02 0.56 0.5 2.87
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.213 0.152 0.106 } } ]
+  name "o157"
+  boundingObject Box { size 0.213 0.152 0.106 }
+}
+Solid {
+  translation 11.92 6.03 0.227
+  rotation 0.97 0.44 0.5 1.42
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.635 0.454 0.318 } } ]
+  name "o158"
+  boundingObject Box { size 0.635 0.454 0.318 }
+}
+Solid {
+  translation 10.80 6.50 0.090
+  rotation 0.47 0.02 0.5 0.48
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.252 0.180 0.126 } } ]
+  name "o159"
+  boundingObject Box { size 0.252 0.180 0.126 }
+}
+Solid {
+  translation 10.19 5.52 0.210
+  rotation 0.65 0.64 0.5 0.11
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.588 0.420 0.294 } } ]
+  name "o160"
+  boundingObject Box { size 0.588 0.420 0.294 }
+}
+Solid {
+  translation -9.95 5.40 0.147
+  rotation 0.01 0.82 0.5 0.50
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.412 0.295 0.206 } } ]
+  name "o161"
+  boundingObject Box { size 0.412 0.295 0.206 }
+}
+Solid {
+  translation -10.56 6.18 0.134
+  rotation 0.99 0.22 0.5 1.26
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.376 0.268 0.188 } } ]
+  name "o162"
+  boundingObject Box { size 0.376 0.268 0.188 }
+}
+Solid {
+  translation -10.80 5.99 0.122
+  rotation 0.63 0.77 0.5 2.27
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.343 0.245 0.171 } } ]
+  name "o163"
+  boundingObject Box { size 0.343 0.245 0.171 }
+}
+Solid {
+  translation -10.52 5.83 0.088
+  rotation 0.89 0.20 0.5 0.06
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.248 0.177 0.124 } } ]
+  name "o164"
+  boundingObject Box { size 0.248 0.177 0.124 }
+}
+Solid {
+  translation -9.95 5.80 0.220
+  rotation 0.47 0.08 0.5 1.09
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.616 0.440 0.308 } } ]
+  name "o165"
+  boundingObject Box { size 0.616 0.440 0.308 }
+}
+Solid {
+  translation -9.75 6.00 0.183
+  rotation 0.27 0.75 0.5 1.12
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.513 0.367 0.257 } } ]
+  name "o166"
+  boundingObject Box { size 0.513 0.367 0.257 }
+}
+Solid {
+  translation -10.20 6.32 0.211
+  rotation 0.56 0.28 0.5 0.32
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.590 0.421 0.295 } } ]
+  name "o167"
+  boundingObject Box { size 0.590 0.421 0.295 }
+}
+Solid {
+  translation -10.76 6.75 0.145
+  rotation 0.58 0.97 0.5 0.72
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.406 0.290 0.203 } } ]
+  name "o168"
+  boundingObject Box { size 0.406 0.290 0.203 }
+}
+Solid {
+  translation 1.49 -5.43 0.170
+  rotation 0.67 0.06 0.5 0.05
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.477 0.341 0.239 } } ]
+  name "o169"
+  boundingObject Box { size 0.477 0.341 0.239 }
+}
+Solid {
+  translation 1.58 -4.58 0.112
+  rotation 0.79 0.06 0.5 1.50
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.314 0.224 0.157 } } ]
+  name "o170"
+  boundingObject Box { size 0.314 0.224 0.157 }
+}
+Solid {
+  translation 1.23 -4.97 0.082
+  rotation 0.56 0.44 0.5 0.31
+  children [ Shape { appearance Roughcast { } geometry Box { size 0.229 0.163 0.114 } } ]
+  name "o171"
+  boundingObject Box { size 0.229 0.163 0.114 }
+}
+Solid {
+  translation 1.94 -5.50 0.097
+  rotation 0.71 0.94 0.5 2.85
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.270 0.193 0.135 } } ]
+  name "o172"
+  boundingObject Box { size 0.270 0.193 0.135 }
+}
+Solid {
+  translation 1.43 -4.98 0.248
+  rotation 0.08 0.45 0.5 2.21
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.694 0.496 0.347 } } ]
+  name "o173"
+  boundingObject Box { size 0.694 0.496 0.347 }
+}
+Solid {
+  translation 0.81 -4.63 0.168
+  rotation 0.82 0.37 0.5 1.23
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.469 0.335 0.235 } } ]
+  name "o174"
+  boundingObject Box { size 0.469 0.335 0.235 }
+}
+Solid {
+  translation 1.54 -5.20 0.155
+  rotation 0.21 0.45 0.5 0.18
+  children [ Shape { appearance PBRAppearance { baseColor 0.4 0.38 0.36 roughness 1 metalness 0 } geometry Box { size 0.434 0.310 0.217 } } ]
+  name "o175"
+  boundingObject Box { size 0.434 0.310 0.217 }
+}
+Solid {
+  translation 1.39 -5.03 0.090
+  rotation 0.26 0.28 0.5 2.35
+  children [ Shape { appearance RedBricks { } geometry Box { size 0.253 0.181 0.127 } } ]
+  name "o176"
+  boundingObject Box { size 0.253 0.181 0.127 }
+}
+Oak {
+  translation -14 10 0
+  name "tree0"
+}
+Pine {
+  translation -14 2 0
+  name "tree1"
+}
+Oak {
+  translation -15 -9 0
+  name "tree2"
+}
+Pine {
+  translation 14 11 0
+  name "tree3"
+}
+Oak {
+  translation 15 -3 0
+  name "tree4"
+}
+Pine {
+  translation 14 -11 0
+  name "tree5"
+}
+Oak {
+  translation -5 15 0
+  name "tree6"
+}
+Pine {
+  translation 5 -15 0
+  name "tree7"
+}
+Oak {
+  translation 12 15 0
+  name "tree8"
+}
+Pine {
+  translation -12 -15 0
+  name "tree9"
+}
+TeslaModel3Simple {
+  translation -5 0.8 0.35
+  rotation 0 0 1 0.3
+  name "car0"
+  color 0.1 0.2 0.6
+}
+TeslaModel3Simple {
+  translation 4.5 -0.9 0.35
+  rotation 0 0 1 2.6
+  name "car1"
+  color 0.8 0.8 0.82
+}
+TeslaModel3Simple {
+  translation 0.9 9 0.35
+  rotation 0 0 1 1.9
+  name "car2"
+  color 0.9 0.6 0.05
+}
+SimpleTwoFloorsHouse {
+  translation -9 19 0
+  name "house0"
+}
+SimpleTwoFloorsHouse {
+  translation 9 19 0
+  name "house1"
+}
+SimpleTwoFloorsHouse {
+  translation -20 -2 0
+  name "house2"
+}
+Pedestrian {
+  translation -7 6 0.2
+  rotation 0 1 0 1.5708
+  name "victim0"
+  controller "<none>"
+  shirtColor 1 0 0
+  pantsColor 0.1 0.1 0.2
+}
+Pedestrian {
+  translation 8 7.5 0.2
+  rotation 0 1 0 1.5708
+  name "victim1"
+  controller "<none>"
+  shirtColor 1 0 0
+  pantsColor 0.1 0.1 0.2
+}
+Pedestrian {
+  translation 6.5 -8 0.2
+  rotation 0 1 0 1.5708
+  name "victim2"
+  controller "<none>"
+  shirtColor 1 0 0
+  pantsColor 0.1 0.1 0.2
+}
+Pedestrian {
+  translation -8 -6.5 0.2
+  rotation 0 1 0 1.5708
+  name "victim3"
+  controller "<none>"
+  shirtColor 1 0 0
+  pantsColor 0.1 0.1 0.2
+}
+Pedestrian {
+  translation 1 -4.5 0.2
+  rotation 0 1 0 1.5708
+  name "victim4"
+  controller "<none>"
+  shirtColor 1 0 0
+  pantsColor 0.1 0.1 0.2
+}
+Pedestrian {
+  translation 2.5 2.5 1.27
+  name "worker0"
+  controller "<none>"
+  shirtColor 0.1 0.3 0.9
+}
+Pedestrian {
+  translation -3 -2.5 1.27
+  name "worker1"
+  controller "<none>"
+  shirtColor 1 0.9 0.1
+}
+Mavic2Pro {
+  translation 0 0 0.1
+  controller "drone"
+}
